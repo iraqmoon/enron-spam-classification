@@ -1,0 +1,14 @@
+# Core versions used to generate the saved results
+numpy==2.0.2
+pandas==2.2.3
+scikit-learn==1.6.1
+
+# Statistical analysis and visualization
+scipy>=1.13,<2.0
+statsmodels>=0.14,<1.0
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<1.0
+
+# Local notebook execution
+ipython>=8,<10
+jupyterlab>=4,<5
